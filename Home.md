@@ -4,5 +4,5 @@ This wiki is open to everyone for documenting the Picroft packaging of Mycroft.
 
 ## Sections
 
-`How Tos`
-`Requests`
+* [[How To|HOWTO]]
+* [[Feature Requests and Ideas|IDEAS]]
