@@ -2,6 +2,8 @@
 
 This wiki is open to everyone for documenting the Picroft packaging of Mycroft.
 
+==> [[Gettting Started Guide]] <==
+
 ## Sections
 
 * [[Hardware]]
