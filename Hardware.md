@@ -1,0 +1,23 @@
+Picroft requires minimal hardware.  Specifically:
+
+Required:
+* Raspberry Pi 3 (it will start on a Pi 2, but that hardware can't quite keep up over time)
+* Any analog speaker
+* USB microphone (see below)
+
+Optional:
+* USB Keyboard
+* HDMI monitor/TV
+
+-------------------
+
+Here is specific hardware that has been tested with Picroft.  If you try other hardware, please edit this page and add your findings!
+
+## Working microphones
+* **Blue Snoball/Snoball Ice** - Works very well
+* **CM108 Based Mics** - The CM108 chip drives many low-priced microphones in various form-factors (if you run 'lsusb' you'll see them as _C-Media Electronics, Inc. CM108 Audio Controller_.  All work, but some are better than others for Picroft purposes.
+   * eBerry Plug and Play Home Studio - decent experience, fair range
+   * Kinobo Makio - functional, but only works at close range
+
+## Incompatible microphones
+* _None at this point_
