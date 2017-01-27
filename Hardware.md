@@ -4,6 +4,7 @@ Required:
 * Raspberry Pi 3 (it will start on a Pi 2, but that hardware can't quite keep up over time)
 * Any analog speaker
 * USB microphone (see below)
+* 4GB microSD (8GB _highly_ recommended)
 
 Optional:
 * USB Keyboard
