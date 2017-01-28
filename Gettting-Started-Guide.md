@@ -21,7 +21,7 @@ Download the latest .img file
 [![Download img](https://github.com/MycroftAI/enclosure-picroft/raw/master/Download-Now-Button-Blue-PNG.png "Download img") Picroft 0.8](https://rebrand.ly/Picroft-0_8)
 
 ### Step 2: Write image to a microSD card
-There are instructions on the link above for Windows, but if you’re using another operating system, check out these guides on Raspberry Pi’s site:
+Check out one of these guides on Raspberry Pi’s site based on the operating system you use:
 
   [Linux instructions](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 
@@ -50,4 +50,4 @@ Mycroft needs to be paired with your account for personalization.  It will promp
 ### Step 6:  Enjoy!
 That’s it! You now have a fully functional Picroft. Feel free to use it as a stand-alone assistant or hook it up to a monitor and keyboard and get to developing right there.  SSH is also enabled by default, so you can remotely connect to it and skip the monitor -- just say "Hey Mycroft, what is your IP Address?"
 
-If you do want to use it with a keyboard and monitor, it’s essentially a Raspbian JessieLite image with Mycroft pre-installed, so a terminal-only client. This means anything you can do on Raspbian JessieLite you can do here; download other packages, get it running as a server...
+If you do want to use it with a keyboard and monitor, it’s essentially a Raspbian Jessie Lite image with Mycroft pre-installed, so a terminal-only client. This means anything you can do on Raspbian Jessie Lite you can do here; download other packages, get it running as a server...
