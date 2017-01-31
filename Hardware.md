@@ -22,3 +22,7 @@ Here is specific hardware that has been tested with Picroft.  If you try other h
 
 ## Incompatible microphones
 * _None at this point_
+
+## Speakers
+
+* **Logitech Z50** - Mono speaker, wired, simple, can be found for cheap.
