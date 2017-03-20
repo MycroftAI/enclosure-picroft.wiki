@@ -5,6 +5,7 @@ Required:
 * Any analog speaker
 * USB microphone (see below)
 * 4GB microSD (8GB _highly_ recommended)
+* Power Supply for the Raspberry Pi (we suggest following the [Pi foundation's recommendation](https://www.raspberrypi.org/documentation/hardware/raspberrypi/power/README.md). This really just means a 2.5A micro usb power supply.)
 
 Optional:
 * USB Keyboard
