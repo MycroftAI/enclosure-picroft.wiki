@@ -53,4 +53,7 @@ Edit the cron jobs for the root user
 sudo crontab -u root -e
 ```
 
-You can either comment out the one line or change the time. By default, it's a 4 AM UTC time.
+You can either comment out the one line or change the time. By default, it's a 4 AM UTC time. The line is as follows:
+```
+0 4 * * *  /usr/bin/apt-get update  >> /var/log/mycroft-update.log  && /usr/bin/apt-get install --only-upgrade mycroft-core mimic -y  >> /var/log/mycroft-update.log
+```
