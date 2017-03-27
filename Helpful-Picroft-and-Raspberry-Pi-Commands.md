@@ -3,7 +3,7 @@ FOR MORE INFO ON THESE COMMANDS, CHECK OUT THE DOCUMENTATION HERE: [Interacting 
 * cli
 * msm
 * say
-* test microphone
+* test_microphone
 * view_log
 
 
