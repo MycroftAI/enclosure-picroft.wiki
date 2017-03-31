@@ -20,5 +20,5 @@ Each are named after what they are logged from, so skills, voice, enclosure, mes
 Configuration file for Picroft specific settings:  
 /home/mycroft/mycroft.conf
 
-Identity file (do not share):
+Identity file (do not share):  
 /home/mycroft/.mycroft/identity/identity2.json
