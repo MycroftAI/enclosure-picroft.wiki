@@ -16,3 +16,6 @@ Logs:
     /var/log  
 Each are named after what they are logged from, so skills, voice, enclosure, messagebus.... All start with     
     mycroft-
+
+Configuration file for Picroft specific settings:  
+/home/mycroft/mycroft.conf
