@@ -28,3 +28,14 @@ nano auto_run.sh
 ```
 similar to this guide:
 [HOWTO_HDMI_audio](https://github.com/MycroftAI/enclosure-picroft/wiki/HOWTO_HDMI_audio).
+
+
+##Alternative Method that edits via mycroft.conf file
+
+NOTE: Be careful when editing the .conf files.
+
+Add a line at the end as follows:
+
+ "listener": {
+    "device_index":0
+}
