@@ -36,6 +36,9 @@ NOTE: Be careful when editing the .conf files.
 
 Add a line at the end as follows:
 
- "listener": {
-    "device_index":0
-}
+     "listener": {  
+        "device_index":0  
+    }  
+
+Make sure to set the device number to the correct device.  
+
