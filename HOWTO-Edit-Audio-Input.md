@@ -3,7 +3,7 @@ NOTE, Work in progress, feel free to add or change any of the below depending on
 
 To see all the audio devices you have, try the command:
 ```
-aplay -L
+arecord -L
 ```
 
 
