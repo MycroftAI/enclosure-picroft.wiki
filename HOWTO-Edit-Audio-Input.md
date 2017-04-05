@@ -4,15 +4,18 @@ NOTE, Work in progress, feel free to add or change any of the below depending on
 
 Use Pulse Audio:  
 
-Run this command:  
+Run this command: 
+``` 
     pacmd list-sources
-
+```
 To see what devices are acting as mics on your Pi. Scroll using Page Up and Page Down. Once you see your device, note the number. 
 
 _Note_: The Blue Snowball is not detected on plugin by Pulse Audio, but if you reboot, it works. If you're mic doesn't show up with pacmd list-sources, try rebooting.  
 
-To swap out the default source, use:  
+To swap out the default source, use: 
+```
     pacmd set-default-source 1  
+```
 
 With 1 being whatever number was listed next to your device.  
 
