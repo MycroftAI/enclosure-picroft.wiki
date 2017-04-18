@@ -13,7 +13,7 @@ Optional:
 
 -------------------
 
-Here is specific hardware that has been tested with Picroft.  If you try other hardware, please edit this page and add your findings! Make sure to either include set-up steps required or say whether or not it's plug-and-play (pap).
+Here is specific hardware that has been tested with Picroft.  If you try other hardware, please edit this page and add your findings! Make sure to either include set-up steps required or say whether or not it's plug-and-play (PAP).
 
 ## Working microphones
 * **Blue Snoball/Snoball Ice** - Works very well
