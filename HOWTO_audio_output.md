@@ -10,7 +10,7 @@ Audio should now play out your TV or monitor with speakers.
 
 # To send audio out through USB (thanks to @btotharye for this):
 
-Using USB Audio as Output
+Using USB Audio as Output (works with dual purpose usb mic/speaker combos)
 
 Typically the USB audio should be connected to hwplug:1,0 but to verify run the following:
 
