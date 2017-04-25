@@ -1,4 +1,4 @@
-# Manually configure the wifi.
+# Manually configure the wifi
 
 It isn't too difficult if you have the Pi plugged in to a keyboard and HDMI monitor:
 
