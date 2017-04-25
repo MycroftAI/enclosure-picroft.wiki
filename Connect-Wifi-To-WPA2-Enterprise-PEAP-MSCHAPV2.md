@@ -17,6 +17,7 @@ sudo nano wpa_supplicant.conf
 
 You will want to add the following section to the bottom of this file, replace the ssid with your SSID, replace the identity with your user name, and finally insert your hash pw after the hash: in the output below.  Hit cntrl+o to save, and cntrl+x to exit, then reboot the pi and if everything is right you will be connected to your new wifi connection.
 
+```
 network={
     ssid="ssid network name"
 	priority=1
@@ -30,3 +31,4 @@ network={
 	phase1="peaplabel=0"
 	phase2="auth=MSCHAPV2"
 }
+```
