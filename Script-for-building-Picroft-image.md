@@ -97,6 +97,7 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_
 - `svn export --force https://github.com/MycroftAI/enclosure-picroft/trunk/home/pi`
 - `cd pi`
 - `ln -s /opt/mycroft/skills/ /home/pi/skills`
+- `chmod +x *.sh`
 
 #### Clear the Bash History
 - `history -c`
