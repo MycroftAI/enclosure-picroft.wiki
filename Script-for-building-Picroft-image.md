@@ -25,12 +25,11 @@ In this document, items that look like `this` are typed at the keyboard on your 
    _**Note**: Menu prompt numbers vary if you use a different base Raspian image_
    - '1 Expand Filesystem'
    - '3 Boot Options'\
-      --> 'B1 Desktop / CLI'\
       --> 'B2 Console Autologin'
-   - '3 Boot Options'\
-      --> 'B2 Wait for Network at Boot'\
+   - '4 Wait for Network at Boot'\
       --> 'No'
-   - '4 Internationalization Options'\
+      --> 'Ok'
+   - '5 Internationalization Options'\
       --> 'I3 Change Keyboard Layout'\
       --> 'Generic 101-key PC'\
       --> 'Other'\
@@ -38,7 +37,7 @@ In this document, items that look like `this` are typed at the keyboard on your 
       --> 'English (US)'\
       --> 'The default for the keyboard layout'\
       --> 'No compose key'
-   - '7 Advanced Options'\
+   - '9 Advanced Options'\
       --> 'A2 Hostname'\
       --> Enter: `picroft`
 
@@ -49,6 +48,7 @@ Finish and allow the reboot
 - `sudo systemctl start ssh.service`
 
 #### Connect to Mycroft repos and pull down current image[edit]
+_OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_
 - Plug in network cable (if not already)
 - `sudo apt-get update`
 - `sudo apt-get install apt-transport-https -y`
@@ -58,58 +58,15 @@ Finish and allow the reboot
 - `sudo apt-get install mycroft-core -y`
 
 #### Install git (for Mycroft Skill Manager, etc)
-- `sudo apt-get install vim-tiny -y`
+- `sudo apt-get install git -y`
 
 #### Install vim (for Arron's general health and well being)
 - `sudo apt-get install vim-tiny -y`
 
-#### Setup wireless network configuration
-- `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf` and edit it to look like this: 
-
-  <pre>#mycroft_p2p_start
-  ctrl_interface=/var/run/wpa_supplicant
-  driver_param=p2p_device=1
-  update_config=1
-  device_name=mycroft-holmes-i
-  device_type=1-0050F204-1
-  p2p_go_intent=10
-  p2p_go_ht40=1
- 
-  network={
-        ssid="MYCROFT"
-        psk="MYCROFT1"
-        proto=RSN
-        key_mgmt=WPA-PSK
-        pairwise=CCMP
-        auth_alg=OPEN
-        mode=3
-        disabled=2
-  }
- 
-  network={
-        ssid="MYCROFT"
-        psk="MYCROFT1"
-        proto=RSN
-        key_mgmt=WPA-PSK
-        pairwise=CCMP
-        auth_alg=OPEN
-        mode=3
-        disabled=2
-  }
-  #mycroft_p2p_end
- 
-  #The follow allows Picroft to automatically connect to any open Wifi network.
-  network={
-      key_mgmt=NONE
-      priority=-999
-  }</pre>
-
-#### Create Skills directory
-- `sudo mkdir /opt/mycroft/skills`
-- `sudo chown 777 /opt/mycroft/skills/`
-
 #### Create CRON job to auto-update at 4am (GMT) nightly
-- `sudo crontab -e` and add the following at the bottom of the CRON file:
+- `sudo crontab -e`
+- Select '2' from the list to pick 'nano' as the default editor
+- add the following at the bottom of the CRON file:
 
   <pre>0 4 * * *  /usr/bin/apt-get update  >> /var/log/mycroft-update.log  && /usr/bin/apt-get install --only-upgrade mycroft-core mimic -y  >> /var/log/mycroft-update.log</pre>
 
@@ -135,7 +92,7 @@ Finish and allow the reboot
 #### Add Picroft components
 - Copy [enclosure-picroft](https://github.com/MycroftAI/enclosure-picroft/tree/master/home/pi) contents into /home/pi/ subdirectory.\
   **NOTE:** _This will overwrite the default .bashrc, which is intended.  It just adds a call to auto_run.sh and enables the_ `ll` _alias._
-- `sudo apt-get subversion -y` (yes, subversion)
+- `sudo apt-get install subversion -y` (yes, subversion)
 - `cd /home`
 - `svn export --force https://github.com/MycroftAI/enclosure-picroft/trunk/home/pi`
 - `cd pi`
