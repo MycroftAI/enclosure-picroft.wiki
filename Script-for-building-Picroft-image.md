@@ -75,6 +75,8 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_
 - `sudo nano /etc/mycroft/mycroft.conf` and add the following:
 
    <pre>{
+     "play_wav_cmdline": "aplay -Dhw:0,0 %1",
+     "play_mp3_cmdline": "mpg123 -a hw:0,0 %1",
      "enclosure": {
         "platform": "picroft",
         "update": true,
