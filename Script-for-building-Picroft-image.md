@@ -23,8 +23,6 @@ In this document, items that look like `this` are typed at the keyboard on your 
 - Log in using username `pi` and password `raspberry`
 - `sudo raspi-config` then follow their menu prompts.\
    _**Note**: Menu prompt numbers vary if you use a different base Raspian image_
-   - '1 Change User Password'\
-      --> Enter: `mycroft`
    - '2 Hostname'\
       --> Enter: `picroft`
    - '3 Boot Options'\
