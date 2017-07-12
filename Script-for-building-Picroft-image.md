@@ -17,19 +17,24 @@ In this document, items that look like `this` are typed at the keyboard on your 
 
 
 #### Create basic image and set operating system options
-- Burn Raspian Lite image to the microSD card. Last used:  [2016-09-23-raspbian-jessie-lite.img](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-09-28/)
+- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](https://www.raspberrypi.org/downloads/raspbian/)
   Note: More recent images can be used, but they may no longer fit on a 4 GB microSD.
 - Install microSD into Raspberry Pi, plug in network cable, keyboard and monitor and power up
-- Log in using username `pi` and password `mycroft`
+- Log in using username `pi` and password `raspberry`
 - `sudo raspi-config` then follow their menu prompts.\
    _**Note**: Menu prompt numbers vary if you use a different base Raspian image_
-   - '1 Expand Filesystem'
+   - '1 Change User Password'\
+      --> Enter: `mycroft`
+   - '2 Hostname'\
+      --> Enter: `picroft`
    - '3 Boot Options'\
+      --> 'B1 Desktop / CLI'\
       --> 'B2 Console Autologin'
-   - '4 Wait for Network at Boot'\
-      --> 'No'
+   - '3 Boot Options'\
+      --> 'B2 Wait for Network at Boot'\
+      --> 'No'\
       --> 'Ok'
-   - '5 Internationalization Options'\
+   - '5 Localisation Options'\
       --> 'I3 Change Keyboard Layout'\
       --> 'Generic 101-key PC'\
       --> 'Other'\
@@ -37,9 +42,8 @@ In this document, items that look like `this` are typed at the keyboard on your 
       --> 'English (US)'\
       --> 'The default for the keyboard layout'\
       --> 'No compose key'
-   - '9 Advanced Options'\
-      --> 'A2 Hostname'\
-      --> Enter: `picroft`
+   - '7 Advanced Options'\
+      -->'A1 Expand Filesystem'
 
 Finish and allow the reboot
 
@@ -47,8 +51,17 @@ Finish and allow the reboot
 - `sudo systemctl enable ssh.service`
 - `sudo systemctl start ssh.service`
 
+**********************************************************************************
+_OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
+- `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`\
+- 'At the end of .conf file input the following with your network information'\
+- <pre>network={
+           ssid="_your network ssid_"
+           psk="_your network password_"
+      }</pre>
+***********************************************************************************
 #### Connect to Mycroft repos and pull down current image[edit]
-_OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_
+
 - Plug in network cable (if not already)
 - `sudo apt-get update`
 - `sudo apt-get install apt-transport-https -y`
@@ -100,6 +113,15 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_
 - `cd pi`
 - `ln -s /opt/mycroft/skills/ /home/pi/skills`
 - `sudo chmod +x *.sh`
+- `sudo chmod +x ~/bin/*`
+
+#### If SSH was used, remove your network information
+- `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+- 'Remove your network information at the end of .conf file'
+- remove-> <pre>network={
+              ssid="_your network ssid_"
+              psk="_your network password_"
+      }</pre>
 
 #### Clear the Bash History
 - `history -c`
