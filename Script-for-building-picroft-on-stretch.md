@@ -17,7 +17,7 @@ In this document, items that look like `this` are typed at the keyboard on your 
 
 
 #### Create basic image and set operating system options
-- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](https://www.raspberrypi.org/downloads/raspbian/)
+- Burn Raspian Lite image to the microSD card. Last used:  [raspian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
   Note: More recent images can be used, but they may no longer fit on a 4 GB microSD.
 - Install microSD into Raspberry Pi, plug in network cable, keyboard and monitor and power up
 - Log in using username `pi` and password `raspberry`
