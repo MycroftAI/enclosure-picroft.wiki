@@ -17,7 +17,7 @@ In this document, items that look like `this` are typed at the keyboard on your 
 
 
 #### Create basic image and set operating system options
-- Burn Raspian Lite image to the microSD card. Last used:  [raspian Stretch](https://www.raspberrypi.org/downloads/raspbian/)
+- Burn Raspian Lite image to the microSD card. Last used:  [Raspian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/)
   Note: More recent images can be used, but they may no longer fit on a 4 GB microSD.
 - Install microSD into Raspberry Pi, plug in network cable, keyboard and monitor and power up
 - Log in using username `pi` and password `raspberry`
@@ -32,7 +32,7 @@ In this document, items that look like `this` are typed at the keyboard on your 
       --> 'B2 Wait for Network at Boot'\
       --> 'No'\
       --> 'Ok'
-   - '5 Localisation Options'\
+   - '4 Localisation Options'\
       --> 'I3 Change Keyboard Layout'\
       --> 'Generic 101-key PC'\
       --> 'Other'\
@@ -63,6 +63,7 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
 - Plug in network cable (if not already)
 - `sudo apt-get update`
 - `sudo apt-get install apt-transport-https -y`
+- `sudo apt-get install dirmngr -y`
 - `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F3B1AA8B`
 - `sudo bash -c 'echo "deb http://repo.mycroft.ai/repos/apt/debian debian main" > /etc/apt/sources.list.d/repo.mycroft.ai.list'`
 - `sudo apt-get update`
