@@ -17,7 +17,7 @@ In this document, items that look like `this` are typed at the keyboard on your 
 
 
 #### Create basic image and set operating system options
-- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](https://www.raspberrypi.org/downloads/raspbian/)
+- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-09-28/)
   Note: More recent images can be used, but they may no longer fit on a 4 GB microSD.
 - Install microSD into Raspberry Pi, plug in network cable, keyboard and monitor and power up
 - Log in using username `pi` and password `raspberry`
@@ -103,15 +103,53 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
    }</pre>
 
 #### Add Picroft components
-- Copy [enclosure-picroft](https://github.com/MycroftAI/enclosure-picroft/tree/master/home/pi) contents into /home/pi/ subdirectory.\
-  **NOTE:** _This will overwrite the default .bashrc, which is intended.  It just adds a call to auto_run.sh and enables the_ `ll` _alias._
-- `sudo apt-get install subversion -y` (yes, subversion)
-- `cd /home`
-- `svn export --force https://github.com/MycroftAI/enclosure-picroft/trunk/home/pi`
-- `cd pi`
-- `ln -s /opt/mycroft/skills/ /home/pi/skills`
-- `sudo chmod +x *.sh`
-- `sudo chmod +x ~/bin/*`
+Copy [enclosure-picroft](https://github.com/MycroftAI/enclosure-picroft/tree/master/home/pi) contents into /home/pi/ subdirectory.
+
+            # Versions don't match...update needed
+            echo "Updating Picroft scripts!"
+            speak "Updating Picroft, please hold on."
+            wget -N https://raw.githubusercontent.com/MycroftAI/enclosure-picroft/master/home/pi/update.sh
+            source update.sh
+            cp /tmp/version ~/version
+
+            # restart
+            echo "Rebooting now"
+            speak "Update complete, restarting."
+            sudo reboot now
+
+#### Create RAM disk for IPC
+* <code>sudo mkdir /ramdisk</code>
+* edit <code>/etc/fstab</code> and add the following line:
+* <code>tmpfs           /ramdisk        tmpfs   rw,nodev,nosuid,size=20M          0  0"</code>
+* Edit <code>/etc/mycroft/mycroft.conf</code> and add the line
+* <code>   "ipc_path": "/ramdisk/mycroft/ipc/"</code>
+* at the end. (remember the comma on the line before)
+
+#### Upgrade packages
+
+Upgrade all packages except raspberrypi-kernel
+* <code>sudo apt-get update</code>
+* <code>echo "raspberrypi-kernel hold" | sudo dpkg --set-selections</code>
+* <code>sudo apt-get upgrade</code>
+
+
+#### Setup packagekit
+* Install the packagekit package.
+* <code>apt-get install packagekit</code>
+* Set a policy allowing the mycroft user to install packages using this by creating the file /etc/polkit-1/localauthority/50-local.d/allow_mycroft_to_install_package.pkla
+* and enter the following
+* <code>[Allow mycroft to install packages using packagekit]
+* Identity=unix-user:mycroft
+* Action=org.freedesktop.packagekit.package-eula-accept;org.freedesktop.packagekit.package-install
+* ResultAny=yes</code>
+
+#### Allow mycroft user to install with pip
+
+Pip doesn't interact with policy kit so a sudoer rule is needed to allow <code>pip install</code> from mycroft without password. Edit /etc/sudoers.d/011_mycroft-nopasswd and add:
+* <code>mycroft ALL=(ALL) NOPASSWD: /usr/local/bin/pip install *</code>
+* Afterwards remove write flag of the file 
+* <code>chmod -w /etc/sudoers.d/011_mycroft-nopasswd</code>
+
 
 #### If SSH was used, remove your network information
 - `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
