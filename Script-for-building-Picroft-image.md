@@ -138,10 +138,9 @@ Upgrade all packages except raspberrypi-kernel
 * <code>apt-get install packagekit</code>
 * Set a policy allowing the mycroft user to install packages using this by creating the file /etc/polkit-1/localauthority/50-local.d/allow_mycroft_to_install_package.pkla
 * and enter the following
-* <code>[Allow mycroft to install packages using packagekit]
-* Identity=unix-user:mycroft
-* Action=org.freedesktop.packagekit.package-eula-accept;org.freedesktop.packagekit.package-install
-* ResultAny=yes</code>
+* <code>[Allow mycroft to install packages using packagekit]</code>
+* <code>Identity=unix-user:mycroft</code>
+* <code>Action=org.freedesktop.packagekit.package-eula-accept;org.freedesktop.packagekit.package-install ResultAny=yes</code>
 
 #### Allow mycroft user to install with pip
 
