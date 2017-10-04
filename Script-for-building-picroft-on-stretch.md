@@ -130,3 +130,10 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
 ***
 
 At this point the microSD card can be read to create a new .IMG file.
+
+
+#### Possible errors
+
+You might get a problem with python not having the ssl-module installed if you follow this setup.
+You will then not be able to install module though pip, which makes installing just about impossible.
+The only way I could solve this was by building my own python, which I would not recommend. Be sure to install libssl-dev first. See instructions on http://www.iot4pi.com/en/raspberry-pi-update-to-python-2-7-9/
