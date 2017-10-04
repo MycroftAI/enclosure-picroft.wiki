@@ -40,7 +40,7 @@ Picroft requires an internet connection.  If you are not connecting your Raspber
 When your Picroft boots it will look for a network connection and will prompt you to setup a Wifi connection if none is found. We would recommend a monitor and keyboard for this, but it’s not absolutely necessary.
 
 1. Use your phone, tablet or laptop to connect to a network with the name (SSID) of MYCROFT
-2. When prompted for a password, enter `MYCROFT1`
+2. When prompted for a password, enter `12345678`
 3. Once connected, use a browser on that device to connect to http://start.mycroft.ai
 4. Follow the prompts there to select the network and enter your password.  Don't worry, your password never leaves the Raspberry Pi (you can see exactly what we are doing [here](https://github.com/MycroftAI/mycroft-core/tree/dev/mycroft/client/wifisetup) -- yay open source!)
 
