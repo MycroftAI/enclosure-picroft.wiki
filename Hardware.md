@@ -16,7 +16,7 @@ Optional:
 Here is specific hardware that has been tested with Picroft.  If you try other hardware, please edit this page and add your findings! Make sure to either include set-up steps required or say whether or not it's plug-and-play (PAP).
 
 ## Working microphones
-* **Blue Snoball/Snoball Ice** - Works very well
+* **Blue Snowball/Snowball Ice** - Works very well
 * **CM108 Based Mics** - The CM108 chip drives many low-priced microphones in various form-factors (if you run 'lsusb' you'll see them as _C-Media Electronics, Inc. CM108 Audio Controller_.  All work, but some are better than others for Picroft purposes.
    * eBerry Plug and Play Home Studio - decent experience, fair range
    * Kinobo Makio - functional, but only works at close range
