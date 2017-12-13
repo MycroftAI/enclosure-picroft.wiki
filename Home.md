@@ -1,12 +1,3 @@
-# Picroft  &mdash; Mycroft on a Raspberry Pi
+<h2>Please note that all <a href="https://mycroft.ai/documentation/">Mycroft Documentation has now moved here</a>.</h2>
 
-This wiki is open to everyone for documenting the Picroft packaging of Mycroft.
-
-==> [[Getting-Started-Guide]] <==
-
-## Sections
-
-* [[Hardware]]
-* [[How To|HOWTO]]
-* [[Feature Requests and Ideas|IDEAS]]
-* [[Script for building Picroft image]]
+<a href="https://mycroft.ai/documentation/picroft">Information on Picroft can be found here.</a>
