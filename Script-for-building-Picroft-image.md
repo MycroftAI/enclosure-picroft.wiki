@@ -17,10 +17,10 @@ In this document, items that look like `this` are typed at the keyboard on your 
 
 
 #### Create basic image and set operating system options
-- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2016-09-28/)
+- Burn Raspian Lite image to the microSD card. Last used:  [2017-07-05-raspbian-jessie-lite.img](http://downloads.raspberrypi.org/raspbian_lite/images/raspbian_lite-2017-07-05/)
   Note: More recent images can be used, but they may no longer fit on a 4 GB microSD.
 - Install microSD into Raspberry Pi, plug in network cable, keyboard and monitor and power up
-- Log in using username `pi` and password `mycroft` (we are changing this back to 'raspberry' in the future.)
+- Log in using username `pi` and password `raspberry`.
 - `sudo raspi-config` then follow their menu prompts.\
    _**Note**: Menu prompt numbers vary if you use a different base Raspian image_
    - '2 Hostname'\
