@@ -66,7 +66,7 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
 - `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys F3B1AA8B`
 - `sudo bash -c 'echo "deb http://repo.mycroft.ai/repos/apt/debian debian main" > /etc/apt/sources.list.d/repo.mycroft.ai.list'`
 - `sudo apt-get update`
-- `sudo apt-get install mycroft-core -y`
+- `sudo apt-get install mycroft-picroft -y`
 
 #### Install git (for Mycroft Skill Manager, etc)
 - `sudo apt-get install git -y`
@@ -79,7 +79,7 @@ _OPTIONAL: Connect via SSH to simplify copy/pasting commands from here on out_\
 - Select '2' from the list to pick 'nano' as the default editor
 - add the following at the bottom of the CRON file:
 
-  <pre>0 4 * * *  /usr/bin/apt-get update  >> /var/log/mycroft-update.log  && /usr/bin/apt-get install --only-upgrade mycroft-core mimic -y  >> /var/log/mycroft-update.log</pre>
+  <pre>0 4 * * *  /usr/bin/apt-get update  >> /var/log/mycroft-update.log  && /usr/bin/apt-get install --only-upgrade mycroft-picroft -y  >> /var/log/mycroft-update.log</pre>
 
 #### Add initial config for platform detection
 - `sudo mkdir /etc/mycroft`
