@@ -1,13 +1,25 @@
 Running mycroft on a pi?  Feel free to contribute your specs & stats using <THIS SCRIPT> (TO UPDATE see https://github.com/MycroftAI/enclosure-picroft/issues/139).
 
- (!) TIP: use reST for editing copy/paste
-
 .. csv-table:: User Community Pi Samples
    :header: "Date Sampled", "Pi HW Version", "mycroft-core", "enclosure-picroft", "Pi HW Thermal Management", "Pi HW Case", "CPU Temp 'C", "GPU Temp 'C", "Load Averages (1/5/15min)", "Contributed By"
    :widths: 20, 20, 10, 10, 10, 10, 10, 10, 10, 10
 
    "YYYY-MM-DD", "Raspberry Pi <#> Model <xyz> Rev <#.#>", "<#.#.#>", "...", "<UPDATE>", "<UPDATE>", "##'C", "##'C", "...", "<USER>"
    "2020-07-03", "Raspberry Pi 3 Model B Plus Rev 1.3", "20.2.4", "Buster Keaton - Pork Pi", "built-in w/ case", "YaeCCC Aluminum Alloy Protective Metal Case Cooling Heatsink (`BJ-0017-D2 <https://www.amazon.ca/gp/product/B07VN41YGV/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1>`_)", "51'C", "52.1'C", " 1.77, 1.75, 1.74", "fermulator"
+
+Contributing
+############
+
+1. Get the latest picroft on your pi running mycroft (ssh in and run updates)
+2. Run the script: `~/scripts/...<TOFILL>...`
+3. Copy the FULL LINE output 
+4. Edit this page and paste into the above table (SORT newest on top)
+   (!) TIP: use reST for editing copy/paste
+5. Update the `<UPDATE>` and `<USER>` cells
+6. Preview to ensure formatting etc look good
+7. Update your wiki update message and save the page
+
+Thanks!
 
 Legend
 ######
