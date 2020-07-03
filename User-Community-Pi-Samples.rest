@@ -1,0 +1,22 @@
+Running mycroft on a pi?  Feel free to contribute your specs & stats using <THIS SCRIPT> (TO UPDATE see https://github.com/MycroftAI/enclosure-picroft/issues/139).
+
+.. csv-table:: User Community Pi Samples
+   :header: "Date Sampled", "Pi HW Version", "mycroft-core", "enclosure-picroft", "Pi HW Thermal Management", "Pi HW Case", "CPU Temp 'C", "GPU Temp 'C", "Load Averages (1/5/15min)", "Contributed By"
+   :widths: 20, 20, 10, 10, 10, 10, 10, 10, 10, 10
+
+   "YYYY-MM-DD", "Raspberry Pi <#> Model <xyz> Rev <#.#>", "<#.#.#>", "...", "<UPDATE>", "<UPDATE>", "22'C", "22'C", "...", "<USER>"
+
+
+Legend
+######
+
+* **Date Sampled**: When the data was taken by the user/script
+* **Pi HW Version**: Human readable description of the raspberry pi hardware specs (model, revision)
+* **mycroft-core version**: https://github.com/MycroftAI/mycroft-core/releases
+* **enclosure-picroft version**: https://raw.githubusercontent.com/MycroftAI/enclosure-picroft/buster/home/pi/version
+* **Pi HW Thermal Management**: replace/update with your notes! (stock, after-market, or custom heatsinks?) - provide links
+* **Pi HW Case**: replace/update with your case model! (no case?, stock, after-market, custom?) - provide links
+* **CPU Temp (Degrees Celsius)**: how hot is the CPU (thermal/temp)
+* **GPU Temp (Degrees Celsius)**: how hot is the GPU (thermal/temp)
+* **Load Averages**: 1/5/15min load averages (how busy is the pi?) https://www.tecmint.com/understand-linux-load-averages-and-monitor-performance/
+* **Contributed By**: your public username (or put anonymous - note that if you edit this page blame/audit will show your username)
